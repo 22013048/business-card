@@ -1,0 +1,35 @@
+body {
+    margin: 20px;
+    font-family:'Courier New', Courier, monospace;
+    text-align:center;
+   
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    border-radius:10px;
+    background: #ffc8dd;
+    color: #2b2839;
+    border-bottom: 6px solid #fb6f92;
+     box-shadow:inset -3px -3px 10px rgba(0,0,0,0.5);
+        
+   
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.card:hover{
+    background-color:#f5cac3;
+    transition:background-color 0.3s ease;
+}
